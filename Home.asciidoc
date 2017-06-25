@@ -2,10 +2,9 @@
 
 The aim is to provide a Behat extension for the purposes of running Windows GUI Test.
 
-#Sample Syntax
+# Sample Syntax
 
    Feature: Testing behat package
-
    @all
    Scenario: Basic - Have access to Behat+seWINium
         Given I am using seWINium
