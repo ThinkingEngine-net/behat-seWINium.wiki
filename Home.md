@@ -8,7 +8,7 @@ Feature: Testing behat package
 
 @all 
 Scenario: Basic - Have access to Behat+seWINium
-	Given I am using seWINium
-	Given I have a seWINium key
-	Given I can contact seWINium
-	Given I can find a window titled "Untitled - Notepad"
+      Given I am using seWINium
+      Given I have a seWINium key
+      Given I can contact seWINium
+      Given I can find a window titled "Untitled - Notepad"
