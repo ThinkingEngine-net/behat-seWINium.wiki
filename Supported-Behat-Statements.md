@@ -29,7 +29,7 @@ Identifies a desktop window desktop window with the exact [ClassName].  The clas
 Selects a desktop window desktop window with the exact [ClassName].  The selected window is used for all statements using the the keyword "selected window". The class name can be found be using the AutoIt tool [Au3Info](https://www.autoitscript.com/autoit3/docs/intro/au3spy.htm).
 
 ## Given I can find a window with a class like "[ClassName Reg Exp]"
-Identifies a desktop window desktop window that matches the regular expressiont [ClassName Reg Exp]. The class name can be found be using the AutoIt tool [Au3Info](https://www.autoitscript.com/autoit3/docs/intro/au3spy.htm).
+Identifies a desktop window desktop window that matches the regular expression [ClassName Reg Exp]. The class name can be found be using the AutoIt tool [Au3Info](https://www.autoitscript.com/autoit3/docs/intro/au3spy.htm).
 
 ## Then I can select a window with a class like "[ClassName Reg Exp]"
-Selects a desktop window desktop window that matches the regular expression[ClassName Reg Exp].  The selected window is used for all statements using the the keyword "selected window". The class name can be found be using the AutoIt tool [Au3Info](https://www.autoitscript.com/autoit3/docs/intro/au3spy.htm).
+Selects a desktop window desktop window that matches the regular expression [ClassName Reg Exp].  The selected window is used for all statements using the the keyword "selected window". The class name can be found be using the AutoIt tool [Au3Info](https://www.autoitscript.com/autoit3/docs/intro/au3spy.htm).
